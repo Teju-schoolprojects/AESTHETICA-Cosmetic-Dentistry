@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AESTHETICA Cosmetic Dentistry | Premium Cosmetic Dentistry & Smile Design</title>
+    <meta name="description" content="Experience the future of smile design at AESTHETICA Cosmetic Dentistry. Try our interactive AESTHETICA Smile Visualizer, view before/after transformations, and book your appointment online.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Premium Header -->
+    <header class="main-header" id="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">
+                    <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-5-9c.83 0 1.5-.67 1.5-1.5S7.83 9 7 9s-1.5.67-1.5 1.5.67 1.5 1.5 1.5zm10 0c.83 0 1.5-.67 1.5-1.5S17.83 9 17 9s-1.5.67-1.5 1.5.67 1.5 1.5 1.5zm-5 7c2.33 0 4.31-1.46 5.11-3.5H6.89c.8 2.04 2.78 3.5 5.11 3.5z" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </span>
+                <span class="logo-text">AESTHETICA <span class="accent-text">Cosmetic Dentistry</span></span>
+            </a>
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#visualizer" class="nav-link">Smile Visualizer</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#booking" class="nav-link">Book Online</a>
+                <a href="#team" class="nav-link">Our Team</a>
+            </nav>
+            <div class="header-actions">
+                <a href="#booking" class="btn btn-primary btn-sm">Book Appointment</a>
+                <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+        <div class="decor-orb orb-hero-1"></div>
+        <div class="decor-orb orb-hero-2"></div>
+        <div class="hero-bg" style="background-image: url('assets/clinic.jpg');"></div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-container">
+            <div class="hero-content reveal">
+                <span class="hero-badge">Next-Generation Smile Design</span>
+                <h1 class="hero-title">Sculpting Your Perfect Smile, <br><span class="accent-text">Virtually & in Reality</span></h1>
+                <p class="hero-subtitle">Experience a revolutionary digital preview of your dream smile before your treatment begins. Luxury cosmetic dentistry tailored precisely for you.</p>
+                <div class="hero-buttons">
+                    <a href="#booking" class="btn btn-primary">Schedule Consultation</a>
+                    <a href="#visualizer" class="btn btn-secondary">Try Smile Visualizer</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">99.8%</span>
+                        <span class="stat-label">Satisfaction</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">15k+</span>
+                        <span class="stat-label">Smile Makeovers</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">15+</span>
+                        <span class="stat-label">Years Excellence</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section" id="services" style="position: relative; overflow: hidden;">
+        <div class="decor-orb orb-services"></div>
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <span class="section-badge">Our Services</span>
+                <h2 class="section-title">Artistry Meets Digital Dental Science</h2>
+                <p class="section-description">We combine state-of-the-art technological innovations with expert clinical skill to provide unmatched cosmetic outcomes.</p>
+            </div>
+            <div class="services-grid reveal-stagger">
+                <!-- Service 1 -->
+                <div class="service-card reveal">
+                    <div class="service-card-media">
+                        <img class="service-img" src="assets/veneers.jpg" alt="Porcelain Veneers" onerror="this.style.display='none';">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M12 3v18M3 12h18M12 3l4.5 4.5M12 21l-4.5-4.5M12 3L7.5 7.5M12 21l4.5-4.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="service-card-content">
+                        <h3 class="service-name">Porcelain Veneers</h3>
+                        <p class="service-text">Ultra-thin custom porcelain shells bonded to the front of teeth to correct color, shape, size, or length, creating a flawless natural look.</p>
+                        <a href="#booking" class="service-link">Learn More 
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <!-- Service 2 -->
+                <div class="service-card reveal">
+                    <div class="service-card-media">
+                        <img class="service-img" src="assets/invisalign.jpg" alt="Invisalign Clear Aligners" onerror="this.style.display='none';">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <circle cx="12" cy="12" r="9"/>
+                                <path d="M12 17v-5M12 7h.01" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="service-card-content">
+                        <h3 class="service-name">Invisalign Clear Aligners</h3>
+                        <p class="service-text">Straighten your teeth discreetly with custom-made, removable clear aligners. Virtually invisible comfort meets advanced tooth movement.</p>
+                        <a href="#booking" class="service-link">Learn More 
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <!-- Service 3 -->
+                <div class="service-card reveal">
+                    <div class="service-card-media">
+                        <img class="service-img" src="assets/whitening.jpg" alt="Laser Teeth Whitening" onerror="this.style.display='none';">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="service-card-content">
+                        <h3 class="service-name">Laser Teeth Whitening</h3>
+                        <p class="service-text">Brighten your smile up to 8 shades in just one hour. Our advanced whitening technology minimizes sensitivity while yielding dramatic results.</p>
+                        <a href="#booking" class="service-link">Learn More 
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <!-- Service 4 -->
+                <div class="service-card reveal">
+                    <div class="service-card-media">
+                        <img class="service-img" src="assets/makeover.jpg" alt="Smile Makeovers" onerror="this.style.display='none';">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M4.5 16.5c-1.5 1.26-2.5 3.19-2.5 5.5h20c0-2.31-1-4.24-2.5-5.5M12 2C7.58 2 4 5.58 4 10c0 4.75 4 7 8 11 4-4 8-6.25 8-11 0-4.42-3.58-8-8-8z" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="service-card-content">
+                        <h3 class="service-name">Smile Makeovers</h3>
+                        <p class="service-text">A comprehensive blend of cosmetic procedures custom-tailored to resolve multiple dental issues and completely transform your smile.</p>
+                        <a href="#booking" class="service-link">Learn More 
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Smile Visualizer -->
+    <section class="visualizer-section" id="visualizer">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <span class="section-badge">Live Simulation</span>
+                <h2 class="section-title">Interactive AESTHETICA Smile Visualizer</h2>
+                <p class="section-description">Drag the controls below to customize your teeth brightness, toggle alignment structures, and preview the power of a custom aesthetic makeover.</p>
+            </div>
+            
+            <div class="visualizer-container-wrapper reveal">
+                <!-- Visualizer Control Panel -->
+                <div class="visualizer-controls">
+                    <div class="control-group">
+                        <h4 class="control-group-title">Adjust Whitening</h4>
+                        <div class="slider-wrapper">
+                            <label for="whitening-slider">Teeth Brightness: <span id="whitening-val">30%</span></label>
+                            <input type="range" id="whitening-slider" min="0" max="100" value="30">
+                        </div>
+                    </div>
+                    
+                    <div class="control-group">
+                        <h4 class="control-group-title">Enhancements</h4>
+                        <div class="toggle-wrapper">
+                            <span>Veneers Simulation</span>
+                            <label class="switch">
+                                <input type="checkbox" id="veneer-toggle">
+                                <span class="slider-toggle"></span>
+                            </label>
+                        </div>
+                        <div class="toggle-wrapper">
+                            <span>Invisalign Tray Overlay</span>
+                            <label class="switch">
+                                <input type="checkbox" id="aligner-toggle">
+                                <span class="slider-toggle"></span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="control-group">
+                        <h4 class="control-group-title">Veneer Smile Shapes</h4>
+                        <div class="shape-selector">
+                            <button class="shape-btn active" data-shape="natural">Natural</button>
+                            <button class="shape-btn" data-shape="hollywood">Hollywood</button>
+                            <button class="shape-btn" data-shape="oval">Oval Classic</button>
+                        </div>
+                    </div>
+
+                    <div class="control-group upload-group">
+                        <h4 class="control-group-title">Try Your Own Photo</h4>
+                        <p class="upload-help">Upload a front-facing selfie with a smile to test.</p>
+                        <div class="file-upload-btn">
+                            <label for="user-photo-upload" class="btn btn-secondary btn-full btn-sm">
+                                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" class="btn-icon">
+                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M17 8l-5-5-5 5M12 3v12" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                Upload Photo
+                            </label>
+                            <input type="file" id="user-photo-upload" accept="image/*" style="display: none;">
+                        </div>
+                        <button id="reset-visualizer" class="btn-link" style="margin-top: 10px; display: none;">Reset to Demo Model</button>
+                    </div>
+                </div>
+
+                <!-- Visualizer Display Box -->
+                <div class="visualizer-display">
+                    <!-- Photo Workspace Container -->
+                    <div class="visualizer-image-container" id="visualizer-workspace">
+                        <!-- Model Image -->
+                        <img id="visualizer-img" src="assets/model.jpg" alt="AESTHETICA Simulation Face">
+                        
+                        <!-- Overlay Canvas for teeth whitening masking -->
+                        <canvas id="visualizer-canvas"></canvas>
+
+                        <!-- Veneers/Teeth Overlay Layer (SVG for fine details) -->
+                        <div class="veneers-svg-overlay" id="veneers-overlay">
+                            <svg viewBox="0 0 500 500" class="teeth-svg">
+                                <!-- Define standard clip path for veneers teeth shapes -->
+                                <defs>
+                                    <!-- We will dynamically show different teeth shape paths -->
+                                    <clipPath id="teeth-clip">
+                                        <!-- Model teeth coordinates -->
+                                        <path id="teeth-clip-path" d="M 215,280 C 225,274 235,271 250,271 C 265,271 275,274 285,280 C 283,288 280,296 276,298 C 268,296 259,294 250,294 C 241,294 232,296 224,298 C 220,296 217,288 215,280 Z"/>
+                                    </clipPath>
+                                </defs>
+                                <!-- Invisalign Aligner Blueprint Path (interactive toggle) -->
+                                <path id="aligner-path" d="M 210,278 Q 230,268 250,268 T 290,278" fill="none" stroke="#6cdbfa" stroke-width="2.5" stroke-dasharray="4,4" style="display: none; opacity: 0.9; filter: drop-shadow(0 0 4px #6cdbfa);"/>
+                            </svg>
+                        </div>
+
+                        <!-- Instruction guide overlay when user uploads custom photo -->
+                        <div class="calibration-overlay" id="calibration-overlay" style="display: none;">
+                            <div class="calibration-box">
+                                <p>Position the marker overlay over your teeth, then click "Apply Mask"</p>
+                                <div class="crop-marker" id="crop-marker"></div>
+                                <button id="apply-calibration-btn" class="btn btn-primary btn-sm">Apply Mask</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="visualizer-label-tag">Interactive Simulation</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Before/After Slider Section -->
+    <section class="gallery-section" id="gallery">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <span class="section-badge">Smile Transformations</span>
+                <h2 class="section-title">See the AESTHETICA Difference</h2>
+                <p class="section-description">Slide the bar to compare a natural smile profile with the stunning, custom dental whitening results achieved at our studio.</p>
+            </div>
+            
+            <div class="slider-comparison-container reveal" id="comparison-slider">
+                <!-- Under Image: After Treatment -->
+                <div class="image-after-wrapper">
+                    <img src="assets/model.jpg" alt="After treatment smile" class="comparison-img">
+                    <div class="slide-tag tag-after">After AESTHETICA</div>
+                </div>
+                
+                <!-- Over Image: Before Treatment (with css yellow filter overlay) -->
+                <div class="image-before-wrapper" id="before-wrapper">
+                    <img src="assets/model.jpg" alt="Before treatment smile" class="comparison-img filter-before">
+                    <div class="slide-tag tag-before">Before</div>
+                </div>
+
+                <!-- Drag Handle -->
+                <div class="slider-drag-handle" id="drag-handle">
+                    <div class="handle-line"></div>
+                    <div class="handle-button">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="3">
+                            <path d="M8 7l-5 5 5 5M16 7l5 5-5 5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <div class="handle-line"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Multi-Step Appointment Booking Section -->
+    <section class="booking-section" id="booking" style="position: relative; overflow: hidden;">
+        <div class="decor-orb orb-booking"></div>
+        <div class="container">
+            <div class="booking-card-wrapper reveal">
+                <div class="booking-info-panel">
+                    <h2 class="booking-title">Book Your Digital Consultation</h2>
+                    <p class="booking-text">Take the first step toward your perfect smile. Schedule an in-person diagnostic scan and detailed smile mockup plan with our specialists.</p>
+                    
+                    <div class="booking-features">
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <polyline points="22 4 12 14.01 9 11.01" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <span>Complimentary 3D smile scan</span>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <polyline points="22 4 12 14.01 9 11.01" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <span>Personalized aesthetic evaluation</span>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <polyline points="22 4 12 14.01 9 11.01" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <span>Zero obligation design roadmap</span>
+                        </div>
+                    </div>
+
+                    <!-- Contact Details Box -->
+                    <div class="booking-contact-box">
+                        <p class="box-subtitle">Need Help Booking?</p>
+                        <a href="tel:+18005557645" class="box-phone">+1 (800) 555-SMILE</a>
+                        <p class="box-hours">Mon - Fri: 8:00 AM - 6:00 PM</p>
+                    </div>
+                </div>
+
+                <!-- Booking Multi-step Form -->
+                <div class="booking-form-panel">
+                    <!-- Progress Bar -->
+                    <div class="booking-progress-container">
+                        <div class="progress-bar" id="booking-progress"></div>
+                        <div class="progress-steps">
+                            <div class="step-indicator active" data-step="1">1</div>
+                            <div class="step-indicator" data-step="2">2</div>
+                            <div class="step-indicator" data-step="3">3</div>
+                            <div class="step-indicator" data-step="4">4</div>
+                        </div>
+                    </div>
+
+                    <form id="booking-form" novalidate>
+                        <!-- STEP 1: SELECT SERVICE -->
+                        <div class="form-step-pane active" data-step="1">
+                            <h3 class="step-title">Select Treatment Service</h3>
+                            <p class="step-desc">Choose the primary service you are interested in discussing.</p>
+                            
+                            <div class="service-selection-grid">
+                                <label class="service-option-card">
+                                    <input type="radio" name="booking-service" value="Porcelain Veneers" required checked>
+                                    <div class="option-content">
+                                        <span class="option-title">Porcelain Veneers</span>
+                                        <span class="option-desc">Perfect chips, gaps, and shapes</span>
+                                    </div>
+                                </label>
+                                <label class="service-option-card">
+                                    <input type="radio" name="booking-service" value="Invisalign Aligners">
+                                    <div class="option-content">
+                                        <span class="option-title">Invisalign Aligners</span>
+                                        <span class="option-desc">Discreet alignment & straightening</span>
+                                    </div>
+                                </label>
+                                <label class="service-option-card">
+                                    <input type="radio" name="booking-service" value="Laser Whitening">
+                                    <div class="option-content">
+                                        <span class="option-title">Laser Teeth Whitening</span>
+                                        <span class="option-desc">Instant shade-lifting treatment</span>
+                                    </div>
+                                </label>
+                                <label class="service-option-card">
+                                    <input type="radio" name="booking-service" value="Smile Makeover">
+                                    <div class="option-content">
+                                        <span class="option-title">Full Smile Makeover</span>
+                                        <span class="option-desc">Complete dental aesthetic overhaul</span>
+                                    </div>
+                                </label>
+                            </div>
+                            <div class="step-buttons">
+                                <button type="button" class="btn btn-primary next-step-btn">Continue</button>
+                            </div>
+                        </div>
+
+                        <!-- STEP 2: CHOOSE DATE & TIME -->
+                        <div class="form-step-pane" data-step="2">
+                            <h3 class="step-title">Preferred Date & Time</h3>
+                            <p class="step-desc">Select a convenient date and time slot for your initial consultation.</p>
+                            
+                            <div class="datetime-grid">
+                                <div class="datepicker-container">
+                                    <label for="booking-date" class="form-label">Consultation Date</label>
+                                    <input type="date" id="booking-date" class="form-control" required>
+                                </div>
+                                <div class="timepicker-container">
+                                    <label class="form-label">Available Slots</label>
+                                    <div class="time-slots-grid" id="time-slots">
+                                        <label class="time-slot">
+                                            <input type="radio" name="booking-time" value="09:00 AM" required checked>
+                                            <span>09:00 AM</span>
+                                        </label>
+                                        <label class="time-slot">
+                                            <input type="radio" name="booking-time" value="10:30 AM">
+                                            <span>10:30 AM</span>
+                                        </label>
+                                        <label class="time-slot">
+                                            <input type="radio" name="booking-time" value="01:00 PM">
+                                            <span>01:00 PM</span>
+                                        </label>
+                                        <label class="time-slot">
+                                            <input type="radio" name="booking-time" value="03:00 PM">
+                                            <span>03:00 PM</span>
+                                        </label>
+                                        <label class="time-slot">
+                                            <input type="radio" name="booking-time" value="04:30 PM">
+                                            <span>04:30 PM</span>
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="step-buttons">
+                                <button type="button" class="btn btn-outline prev-step-btn">Back</button>
+                                <button type="button" class="btn btn-primary next-step-btn">Continue</button>
+                            </div>
+                        </div>
+
+                        <!-- STEP 3: PATIENT DETAILS -->
+                        <div class="form-step-pane" data-step="3">
+                            <h3 class="step-title">Your Details</h3>
+                            <p class="step-desc">Provide your contact info so we can confirm your session.</p>
+                            
+                            <div class="details-form-fields">
+                                <div class="form-group-half">
+                                    <div class="form-field-wrapper">
+                                        <label for="booking-name" class="form-label">Full Name</label>
+                                        <input type="text" id="booking-name" class="form-control" placeholder="Jane Doe" required>
+                                    </div>
+                                    <div class="form-field-wrapper">
+                                        <label for="booking-email" class="form-label">Email Address</label>
+                                        <input type="email" id="booking-email" class="form-control" placeholder="jane@example.com" required>
+                                    </div>
+                                </div>
+                                <div class="form-field-wrapper">
+                                    <label for="booking-phone" class="form-label">Phone Number</label>
+                                    <input type="tel" id="booking-phone" class="form-control" placeholder="(555) 123-4567" required>
+                                </div>
+                                <div class="form-field-wrapper">
+                                    <label for="booking-notes" class="form-label">Additional Message / Concerns (Optional)</label>
+                                    <textarea id="booking-notes" class="form-control" rows="3" placeholder="Tell us about your dental goals..."></textarea>
+                                </div>
+                            </div>
+                            <div class="step-buttons">
+                                <button type="button" class="btn btn-outline prev-step-btn">Back</button>
+                                <button type="submit" class="btn btn-primary submit-booking-btn">Confirm Reservation</button>
+                            </div>
+                        </div>
+
+                        <!-- STEP 4: SUCCESS CONFIRMATION -->
+                        <div class="form-step-pane text-center" data-step="4">
+                            <div class="success-icon-badge">
+                                <svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2.5">
+                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <polyline points="22 4 12 14.01 9 11.01" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <h3 class="step-title">Consultation Reserved!</h3>
+                            <p class="success-msg">Thank you, <strong id="summary-name">Jane Doe</strong>. Your design session for <strong id="summary-service">Porcelain Veneers</strong> has been tentatively booked.</p>
+                            
+                            <div class="confirmation-summary-box">
+                                <div class="summary-row">
+                                    <span>Date:</span>
+                                    <strong id="summary-date">Thursday, July 9, 2026</strong>
+                                </div>
+                                <div class="summary-row">
+                                    <span>Time:</span>
+                                    <strong id="summary-time">10:30 AM</strong>
+                                </div>
+                                <div class="summary-row">
+                                    <span>Location:</span>
+                                    <strong>404 Smile Way, Suite A</strong>
+                                </div>
+                            </div>
+
+                            <p class="follow-up-note">A confirmation email and SMS reminder with directions has been sent to you. We look forward to designing your smile!</p>
+                            
+                            <div class="step-buttons" style="justify-content: center;">
+                                <button type="button" id="reset-booking-btn" class="btn btn-primary">Book Another Session</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <span class="section-badge">Reviews</span>
+                <h2 class="section-title">Client Success Stories</h2>
+                <p class="section-description">Hear from clients who redefined their confidence and smile profile at AESTHETICA Cosmetic Dentistry.</p>
+            </div>
+
+            <div class="testimonial-carousel-wrapper reveal">
+                <div class="testimonials-track" id="testimonials-track">
+                    <!-- Testimonial 1 -->
+                    <div class="testimonial-slide active">
+                        <div class="stars">★★★★★</div>
+                        <p class="testimonial-quote">"The Virtual Smile Visualizer completely sold me. Being able to see how Invisalign would shift my smile beforehand took away all my anxiety. The treatment process matched the simulator perfectly!"</p>
+                        <div class="client-info">
+                            <span class="client-name">Sarah Jenkins</span>
+                            <span class="client-treatment">Invisalign Patient</span>
+                        </div>
+                    </div>
+                    <!-- Testimonial 2 -->
+                    <div class="testimonial-slide">
+                        <div class="stars">★★★★★</div>
+                        <p class="testimonial-quote">"Absolute luxury from start to finish. The team at AESTHETICA are dentists, but they are also artists. My custom veneers look so natural, and I receive compliments on my smile every single day."</p>
+                        <div class="client-info">
+                            <span class="client-name">Marcus Vance</span>
+                            <span class="client-treatment">Porcelain Veneers Client</span>
+                        </div>
+                    </div>
+                    <!-- Testimonial 3 -->
+                    <div class="testimonial-slide">
+                        <div class="stars">★★★★★</div>
+                        <p class="testimonial-quote">"Laser Teeth Whitening in under an hour with literally zero pain or sensitivity. The results are unbelievable. This place feels more like a premium wellness spa than a dental clinic."</p>
+                        <div class="client-info">
+                            <span class="client-name">Elena Rostova</span>
+                            <span class="client-treatment">Teeth Whitening Client</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="carousel-dots" id="carousel-dots">
+                    <span class="dot active" data-slide="0"></span>
+                    <span class="dot" data-slide="1"></span>
+                    <span class="dot" data-slide="2"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team-section" id="team">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <span class="section-badge">Our Specialists</span>
+                <h2 class="section-title">Meet Our Smile Designers</h2>
+                <p class="section-description">Our industry-leading clinical team combines cosmetic specialization with digital dental engineering.</p>
+            </div>
+            
+            <div class="team-grid reveal-stagger">
+                <!-- Member 1 -->
+                <div class="team-card reveal">
+                    <div class="team-image-box">
+                        <img class="team-img" src="assets/evelyn.jpg" alt="Dr. Evelyn Sterling" onerror="this.style.display='none';">
+                        <div class="dummy-member-bg">
+                            <svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="currentColor" stroke-width="1" class="avatar-svg">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2M12 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8z" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h4 class="member-name">Dr. Evelyn Sterling, DDS</h4>
+                        <p class="member-role">Founder & Lead Smile Designer</p>
+                        <p class="member-bio">Over 15 years crafting premium cosmetic veneers. Graduate of Columbia Dental School; pioneer in digital diagnostics.</p>
+                    </div>
+                </div>
+                <!-- Member 2 -->
+                <div class="team-card reveal">
+                    <div class="team-image-box">
+                        <img class="team-img" src="assets/alexander.jpg" alt="Dr. Alexander Park" onerror="this.style.display='none';">
+                        <div class="dummy-member-bg">
+                            <svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="currentColor" stroke-width="1" class="avatar-svg">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2M12 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8z" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h4 class="member-name">Dr. Alexander Park, DMD</h4>
+                        <p class="member-role">Orthodontic & Invisalign Specialist</p>
+                        <p class="member-bio">Recognized Invisalign Diamond Provider. Focused on bio-compatible alignment and smile balance optimizations.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-col-about">
+                <a href="#" class="logo footer-logo">
+                    <span class="logo-text">AESTHETICA <span class="accent-text">Cosmetic Dentistry</span></span>
+                </a>
+                <p class="footer-desc">Redefining modern cosmetic dentistry through high-end digital design and artistic clinical mastery. Beautiful smiles, virtualized and realized.</p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                            <rect x="2" y="9" width="4" height="12"></rect>
+                            <circle cx="4" cy="4" r="2"></circle>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="footer-col-links">
+                <h4 class="footer-title">Navigation</h4>
+                <ul class="footer-links-list">
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#visualizer">Smile Visualizer</a></li>
+                    <li><a href="#gallery">Before/After Gallery</a></li>
+                    <li><a href="#booking">Book Appointment</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col-contact">
+                <h4 class="footer-title">Contact & Location</h4>
+                <p class="contact-info-item">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" class="footer-contact-icon">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                        <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                    <span>404 Smile Way, Suite A, Beverly Hills, CA 90210</span>
+                </p>
+                <p class="contact-info-item">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" class="footer-contact-icon">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                    </svg>
+                    <span>+1 (800) 555-7645</span>
+                </p>
+                <p class="contact-info-item">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" class="footer-contact-icon">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                        <polyline points="22,6 12,13 2,6"></polyline>
+                    </svg>
+                    <span>hello@aesthetica.com</span>
+                </p>
+            </div>
+
+            <div class="footer-col-hours">
+                <h4 class="footer-title">Studio Hours</h4>
+                <ul class="hours-list">
+                    <li><span>Monday - Friday:</span> <strong>8:00 AM - 6:00 PM</strong></li>
+                    <li><span>Saturday:</span> <strong>9:00 AM - 2:00 PM</strong></li>
+                    <li><span>Sunday:</span> <strong>Closed</strong></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container footer-bottom-content">
+                <p>&copy; 2026 AESTHETICA Cosmetic Dentistry. All rights reserved. Created for premium aesthetic representations.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
